@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Workflow</title><desc id="d">Cattle vocalizes, device records, deep learning inference, decision, then alert path or healthy record.</desc><defs><marker id="m0b3d33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b3d33"/></marker><marker id="mb3441f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3441f"/></marker></defs><rect width="1280" height="480" rx="14" fill="#f2f5f0"/><text x="165" y="40" font-size="20" font-weight="700" fill="#b3441f" text-anchor="middle" >1</text>
+<text x="515" y="40" font-size="20" font-weight="700" fill="#b3441f" text-anchor="middle" >2</text>
+<text x="865" y="40" font-size="20" font-weight="700" fill="#b3441f" text-anchor="middle" >3</text>
+<rect x="40" y="56" width="250" height="104" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="165.0" y="113.5" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >The cattle vocalizes</text>
+<rect x="390" y="56" width="250" height="104" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="515.0" y="103.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >The device mounted to</text>
+<text x="515.0" y="124.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >the body records it</text>
+<rect x="740" y="56" width="250" height="104" rx="10" fill="#0b4237" stroke="#0b4237" stroke-width="1.5"/>
+<text x="865.0" y="113.5" font-size="17" font-weight="600" fill="#fff" text-anchor="middle" >Deep learning inference</text>
+<path d="M290 108 L388 108" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<path d="M640 108 L738 108" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<path d="M865 160 L865 206" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<path d="M865 208L985 278L865 348L745 278Z" fill="#fff" stroke="#b3441f" stroke-width="2"/>
+<text x="865" y="274" font-size="14.5" font-weight="600" fill="#0b3d33" text-anchor="middle" >Is the cattle in</text>
+<text x="865" y="293" font-size="14.5" font-weight="600" fill="#0b3d33" text-anchor="middle" >distress / unhealthy?</text>
+<text x="1000" y="250" font-size="20" font-weight="700" fill="#b3441f" text-anchor="middle" >4</text>
+<path d="M745 278 L642 278" fill="none" stroke="#b3441f" stroke-width="2" stroke-linejoin="round"  marker-end="url(#mb3441f)" />
+<text x="694" y="267" font-size="14.5" font-weight="600" fill="#b3441f" text-anchor="middle" >Yes</text>
+<rect x="390" y="226" width="250" height="104" rx="10" fill="#ffffff" stroke="#b3441f" stroke-width="1.5"/>
+<text x="515.0" y="283.5" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >Notify the user via SMS</text>
+<path d="M390 278 L292 278" fill="none" stroke="#b3441f" stroke-width="2" stroke-linejoin="round"  marker-end="url(#mb3441f)" />
+<rect x="40" y="226" width="250" height="104" rx="10" fill="#ffffff" stroke="#b3441f" stroke-width="1.5"/>
+<text x="165.0" y="263.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >Upload the recording</text>
+<text x="165.0" y="285.0" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >to Firebase Storage and create</text>
+<text x="165.0" y="303.5" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >a record in Firestore</text>
+<path d="M165 330 L165 368" fill="none" stroke="#b3441f" stroke-width="2" stroke-linejoin="round"  marker-end="url(#mb3441f)" />
+<rect x="40" y="370" width="250" height="86" rx="10" fill="#ffffff" stroke="#b3441f" stroke-width="1.5"/>
+<text x="165.0" y="408.0" font-size="16" font-weight="600" fill="#0b3d33" text-anchor="middle" >Optionally send a push</text>
+<text x="165.0" y="428.0" font-size="16" font-weight="600" fill="#0b3d33" text-anchor="middle" >notification to Android</text>
+<path d="M865 348 L865 376" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<text x="880" y="367" font-size="14.5" font-weight="600" fill="#0b3d33" text-anchor="start" >No</text>
+<rect x="740" y="378" width="250" height="78" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="865.0" y="410.8" font-size="16" font-weight="600" fill="#0b3d33" text-anchor="middle" >Create a Firestore record</text>
+<text x="865.0" y="431.8" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >as healthy / normal</text>
+<rect x="1040" y="56" width="200" height="400" rx="10" fill="#e5ede6"/>
+<text x="1060" y="88" font-size="15" font-weight="600" fill="#0b3d33" text-anchor="start" >Output classes</text>
+<text x="1060" y="124" font-size="15" font-weight="600" fill="#0b3d33" text-anchor="start" >Cow model</text>
+<text x="1060" y="151" font-size="15" font-weight="400" fill="#4a665f" text-anchor="start" >Distress</text>
+<text x="1060" y="178" font-size="15" font-weight="400" fill="#4a665f" text-anchor="start" >Normal</text>
+<text x="1060" y="232" font-size="15" font-weight="600" fill="#0b3d33" text-anchor="start" >Chicken model</text>
+<text x="1060" y="259" font-size="15" font-weight="400" fill="#4a665f" text-anchor="start" >Healthy</text>
+<text x="1060" y="286" font-size="15" font-weight="400" fill="#4a665f" text-anchor="start" >Unhealthy</text>
+<text x="1060" y="313" font-size="15" font-weight="400" fill="#4a665f" text-anchor="start" >Distress</text></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 230" width="1280" height="230" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title id="t">Audio processing pipeline</title><desc id="d">Audio file, noise reduction, mel spectrogram, log mel spectrogram, normalized log mel spectrogram, VGG16.</desc><defs><marker id="m0b3d33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b3d33"/></marker></defs><rect width="1280" height="230" rx="14" fill="#f2f5f0"/><rect x="30" y="55" width="180" height="120" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="120.0" y="100.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >Audio file</text>
+<text x="120.0" y="122.0" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >Received from the</text>
+<text x="120.0" y="140.5" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >recorder module</text>
+<path d="M210 115 L236 115" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<rect x="238" y="55" width="180" height="120" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="328.0" y="100.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >Noise reduction</text>
+<text x="328.0" y="122.0" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >Noise model built from</text>
+<text x="328.0" y="140.5" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >background noise</text>
+<path d="M418 115 L444 115" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<rect x="446" y="55" width="180" height="120" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="536.0" y="100.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >Mel spectrogram</text>
+<text x="536.0" y="122.0" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >Frequency on the</text>
+<text x="536.0" y="140.5" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >mel scale</text>
+<path d="M626 115 L652 115" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<rect x="654" y="55" width="180" height="120" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="744.0" y="100.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >Log-mel</text>
+<text x="744.0" y="122.0" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >Intensity on a</text>
+<text x="744.0" y="140.5" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >logarithmic scale</text>
+<path d="M834 115 L860 115" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<rect x="862" y="55" width="180" height="120" rx="10" fill="#ffffff" stroke="#b4c6bd" stroke-width="1.5"/>
+<text x="952.0" y="100.0" font-size="17" font-weight="600" fill="#0b3d33" text-anchor="middle" >Normalized</text>
+<text x="952.0" y="122.0" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >Normalized log-mel</text>
+<text x="952.0" y="140.5" font-size="13.5" font-weight="400" fill="#4a665f" text-anchor="middle" >spectrograms</text>
+<path d="M1042 115 L1068 115" fill="none" stroke="#0b3d33" stroke-width="2" stroke-linejoin="round"  marker-end="url(#m0b3d33)" />
+<rect x="1070" y="55" width="180" height="120" rx="10" fill="#0b4237" stroke="#0b4237" stroke-width="1.5"/>
+<text x="1160.0" y="100.0" font-size="17" font-weight="600" fill="#fff" text-anchor="middle" >VGG16</text>
+<text x="1160.0" y="122.0" font-size="13.5" font-weight="400" fill="#fff" text-anchor="middle" >Transfer learning</text>
+<text x="1160.0" y="140.5" font-size="13.5" font-weight="400" fill="#fff" text-anchor="middle" >classifier</text></svg>
